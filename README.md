@@ -442,7 +442,7 @@ The web application login modal includes **1-Click Instant Demo Login Buttons**:
 Because the React frontend is compiled directly into Spring Boot's static folder (`backend/src/main/resources/static`), running the Spring Boot backend serves the **entire full-stack application** on port 8080:
 
 ```powershell
-cd C:\Users\hp\.gemini\antigravity-ide\scratch\terravoyage-tourism-platform\backend
+cd backend
 mvn spring-boot:run
 ```
 
