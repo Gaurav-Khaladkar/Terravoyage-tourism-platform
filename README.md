@@ -475,6 +475,27 @@ Orchestrates PostgreSQL 16 (`:5432`), Spring Boot (`:8080`), Python FastAPI (`:8
 
 ---
 
+## 👨‍💻 Author
+
+<p align="left">
+  <strong>Gaurav Khaladkar</strong><br>
+  <em>Cloud &amp; DevOps Engineer</em>
+</p>
+
+<p align="left">
+  <a href="https://github.com/Gaurav-Khaladkar"><img src="https://img.shields.io/badge/GitHub-Gaurav--Khaladkar-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/gaurav-khaladkar/"><img src="https://img.shields.io/badge/LinkedIn-Gaurav%20Khaladkar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:gauravkhaldkar2001@gmail.com"><img src="https://img.shields.io/badge/Email-gauravkhaldkar2001%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+
+---
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=10,185,129,6,182,212&height=120&section=footer" width="100%" alt="TerraVoyage Footer" />
 </p>
